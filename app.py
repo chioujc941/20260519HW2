@@ -7,7 +7,8 @@ with st.sidebar:
 col_left, col_right = st.columns([1, 2], gap="large")
 
 with col_left:
-    with st.container(border=True): 
+    with st.container(border=True):
+        st.write("檢視區")
       tag = st.pills(
               "行程屬性",
               ["#工作", "#家庭", "#緊急"]
@@ -18,7 +19,7 @@ with col_left:
 
 with col_right: 
     with st.container(border=True): 
-      st.write("檢視區")
+      st.write("提醒區")
       is_open = st.toggle(
                   "開啟 24H 郵件自動發信通知",
                   value=True
