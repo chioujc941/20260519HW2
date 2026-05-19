@@ -9,11 +9,11 @@ col_left, col_right = st.columns([1, 2], gap="large")
 with col_left:
     with st.container(border=True):
         st.write("檢視區")
-      tag = st.pills(
+        tag = st.pills(
               "行程屬性",
               ["#工作", "#家庭", "#緊急"]
             )
-      note = st.text_area(
+        note = st.text_area(
               "行程備忘錄 / 詳細說明"
             )
 
